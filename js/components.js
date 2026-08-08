@@ -19,7 +19,7 @@ function loadComponents() {
           </div>
         </a>
 
-        <nav class="nav">
+        <nav class="nav" aria-label="Main navigation">
           <a href="index.html" class="nav-link">Home</a>
           <a href="services.html" class="nav-link">Services</a>
           <a href="about.html" class="nav-link">About Team</a>
@@ -73,7 +73,7 @@ function loadComponents() {
               Turning ideas into impact through technology, media, and branding.
             </p>
           </div>
-          <div class="footer-column">
+          <nav class="footer-column" aria-label="Services navigation">
             <h4>Services</h4>
             <ul class="footer-links">
               <li><a href="services.html?category=web">Web & Tech</a></li>
@@ -83,8 +83,8 @@ function loadComponents() {
                 <a href="services.html?category=design">Graphic Design</a>
               </li>
             </ul>
-          </div>
-          <div class="footer-column">
+          </nav>
+          <nav class="footer-column" aria-label="Company navigation">
             <h4>Company</h4>
             <ul class="footer-links">
               <li><a href="about.html">About Us</a></li>
@@ -92,8 +92,8 @@ function loadComponents() {
               <li><a href="contact.html">Contact</a></li>
               <li><a href="index.html#clients">Clients</a></li>
             </ul>
-          </div>
-          <div class="footer-column">
+          </nav>
+          <nav class="footer-column" aria-label="Contact navigation">
             <h4>Contact</h4>
             <ul class="footer-links">
               <li><a href="https://wa.me/919790077978">+91 97900 77978</a></li>
@@ -103,7 +103,7 @@ function loadComponents() {
                 >
               </li>
             </ul>
-          </div>
+          </nav>
         </div>
         <div class="footer-bottom">
           <p>
@@ -144,43 +144,142 @@ function loadComponents() {
     }
   }
 
-  // Inject ProfessionalService JSON-LD Schema
+  // Inject comprehensive JSON-LD Schema
   if (!document.getElementById('trillion-schema')) {
-    const schemaJSON = {
-      "@context": "https://schema.org",
-      "@type": "ProfessionalService",
-      "@id": "https://www.trilliontechies.com/#organization",
-      "name": "Trillion Techies",
-      "url": "https://www.trilliontechies.com/",
-      "logo": "https://www.trilliontechies.com/assets/logos/Main_logo-removebg-preview.png",
-      "image": "https://www.trilliontechies.com/assets/logos/main%20light.png",
-      "description": "Creative Media Meets Technology. Trillion Techies builds websites, business software, brand systems, social media content, and digital growth campaigns.",
-      "telephone": "+91-97900-77978",
-      "email": "trilliontechiesofficial@gmail.com",
-      "address": {
-        "@type": "PostalAddress",
-        "addressCountry": "IN"
-      },
-      "priceRange": "$$",
-      "sameAs": [
-        "https://www.instagram.com/trilliontechies",
-        "https://www.linkedin.com/company/trilliontechies"
-      ],
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "Digital Services",
-        "itemListElement": [
-          { "@type": "Service", "name": "Web & Tech Development" },
-          { "@type": "Service", "name": "Digital Media & Video Editing" },
-          { "@type": "Service", "name": "Graphic Design & Branding" },
-          { "@type": "Service", "name": "Social Media Management" }
+    const schemas = [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://www.trilliontechies.com/#organization",
+        "name": "Trillion Techies",
+        "alternateName": "Trillion Techies Official",
+        "url": "https://www.trilliontechies.com/",
+        "logo": "https://www.trilliontechies.com/assets/logos/Main_logo-removebg-preview.png",
+        "image": "https://www.trilliontechies.com/assets/logos/main%20light.png",
+        "description": "Trillion Techies is a next-generation IT services, digital marketing, branding, and business automation company founded by Naveen Kumar G, Yuvanesh G, and Theshana P. We help startups, educational institutions, and businesses grow through technology, creativity, and digital transformation.",
+        "foundingDate": "2024",
+        "founder": [
+          {"@type": "Person", "name": "Naveen Kumar G", "jobTitle": "Founder & CEO"},
+          {"@type": "Person", "name": "Yuvanesh G", "jobTitle": "Founder & CTO"},
+          {"@type": "Person", "name": "Theshana P", "jobTitle": "Co-Founder & COO"}
+        ],
+        "telephone": "+91-97900-77978",
+        "email": "trilliontechiesofficial@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Vellore",
+          "addressRegion": "Tamil Nadu",
+          "addressCountry": "IN"
+        },
+        "areaServed": [
+          {"@type": "City", "name": "Vellore"},
+          {"@type": "City", "name": "Kancheepuram"},
+          {"@type": "City", "name": "Ranipet"},
+          {"@type": "City", "name": "Dharmapuri"},
+          {"@type": "State", "name": "Tamil Nadu"},
+          {"@type": "Country", "name": "India"}
+        ],
+        "sameAs": [
+          "https://www.instagram.com/trilliontechiesofficial",
+          "https://www.linkedin.com/company/trillion-techies",
+          "https://www.youtube.com/@trilliontechies",
+          "https://www.facebook.com/trilliontechiesofficial"
+        ],
+        "knowsAbout": [
+          "Website Development", "Digital Marketing", "SEO Services",
+          "Social Media Marketing", "Graphic Design", "Video Production",
+          "App Development", "AI Solutions", "Business Automation",
+          "Branding", "Technical Consulting"
         ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "Trillion Techies",
+        "url": "https://www.trilliontechies.com/",
+        "telephone": "+91-97900-77978",
+        "email": "trilliontechiesofficial@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Vellore",
+          "addressRegion": "Tamil Nadu",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "12.9165",
+          "longitude": "79.1325"
+        },
+        "priceRange": "₹₹",
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Digital Services",
+          "itemListElement": [
+            {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Website Development", "description": "Portfolio websites, business websites, landing pages, SEO-optimized responsive design"}},
+            {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Digital Marketing & SEO", "description": "Website SEO, YouTube SEO, Instagram SEO, Google Business Profile optimization, keyword research"}},
+            {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Social Media Marketing", "description": "Instagram, Facebook, LinkedIn, YouTube management with content calendars, analytics & growth strategy"}},
+            {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Graphic Design & Branding", "description": "Logo design, brand identity, social media creatives, brochures, event branding & packaging design"}},
+            {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Video Production", "description": "Professional video editing, reels, motion graphics, corporate videos, event highlights & promotional videos"}},
+            {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "App Development", "description": "Android apps, Flutter apps, business apps, automation apps & internal management systems"}},
+            {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AI Solutions & Business Automation", "description": "AI chatbots, workflow automation, CRM systems, document automation & AI integrations"}}
+          ]
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Trillion Techies",
+        "url": "https://www.trilliontechies.com/"
       }
+    ];
+
+    // Page specific schema
+    const currentPath = window.location.pathname;
+    const pageName = currentPath.split('/').pop().replace('.html', '') || 'index';
+    
+    // Breadcrumbs
+    const breadcrumbSchema = {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.trilliontechies.com/"}
+      ]
     };
+
+    if (pageName !== 'index' && pageName !== '') {
+      breadcrumbSchema.itemListElement.push({
+        "@type": "ListItem",
+        "position": 2,
+        "name": pageName.charAt(0).toUpperCase() + pageName.slice(1),
+        "item": "https://www.trilliontechies.com/" + pageName + ".html"
+      });
+    }
+    schemas.push(breadcrumbSchema);
+
+    // FAQ for Contact Page
+    if (pageName === 'contact') {
+      schemas.push({
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "How quickly can Trillion Techies start my project?", "acceptedAnswer": {"@type": "Answer", "text": "We typically provide a proposal within 48 hours and can start most projects within 1-2 weeks of approval."}},
+          {"@type": "Question", "name": "What is Trillion Techies' pricing structure?", "acceptedAnswer": {"@type": "Answer", "text": "We offer flexible pricing based on project scope. Contact us for a custom quote tailored to your needs."}},
+          {"@type": "Question", "name": "Does Trillion Techies work with clients outside India?", "acceptedAnswer": {"@type": "Answer", "text": "Yes! We work with clients globally. Our remote-first approach allows us to serve clients anywhere."}},
+          {"@type": "Question", "name": "What support does Trillion Techies offer after project launch?", "acceptedAnswer": {"@type": "Answer", "text": "We provide ongoing support and maintenance packages to ensure your project continues to succeed."}}
+        ]
+      });
+    }
+
     const script = document.createElement('script');
     script.type = 'application/ld+json';
     script.id = 'trillion-schema';
-    script.text = JSON.stringify(schemaJSON, null, 2);
+    script.text = JSON.stringify(schemas, null, 2);
     document.head.appendChild(script);
   }
 }

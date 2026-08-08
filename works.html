@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Explore how Trillion Techies works with each client - the services we provide and the graphic design, video editing, and branding projects we deliver for them.">
+  <meta name="theme-color" content="#0D0D0D">
+  <script>
+    (function () {
+      if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+
+  <!-- SEO & Social Meta Tags -->
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.trilliontechies.com/works.html">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.trilliontechies.com/works.html">
+  <meta property="og:title" content="Works | Trillion Techies">
+  <meta property="og:description"
+    content="Explore how Trillion Techies works with each client - the services we provide and the projects we deliver for them.">
+  <meta property="og:image" content="https://www.trilliontechies.com/assets/logos/main%20light.png">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://www.trilliontechies.com/works.html">
+  <meta property="twitter:title" content="Works | Trillion Techies">
+  <meta property="twitter:description"
+    content="Explore how Trillion Techies works with each client - the services we provide and the projects we deliver for them.">
+  <meta property="twitter:image" content="https://www.trilliontechies.com/assets/logos/main%20light.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/logos/Main_logo-removebg-preview.png">
+  <link rel="apple-touch-icon" href="assets/logos/Main_logo-removebg-preview.png">
+
+  <title>Works | Trillion Techies</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+
+<body>
+  <!-- Header -->
+
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <h1 class="reveal">Our <span class="text-gradient">Works</span></h1>
+      <p class="reveal stagger-1">Pick a client to explore what we do for them — the services we provide and the
+        graphic design, video editing, and media projects we deliver.</p>
+    </div>
+  </section>
+
+  <!-- Works Section -->
+  <section class="section pt-0">
+    <div class="container">
+      <!-- Client Filters -->
+      <div class="filter-bar reveal" id="work-subfilters" style="margin-bottom: 40px;">
+        <button class="filter-btn sub active" data-filter="amcet">AMCET</button>
+        <button class="filter-btn sub" data-filter="amws">AMWS</button>
+        <button class="filter-btn sub" data-filter="rbmhss">RBMHSS</button>
+        <button class="filter-btn sub" data-filter="sspl">SSPL</button>
+        <button class="filter-btn sub" data-filter="yi">Young Indians</button>
+      </div>
+
+      <!-- Client Detail Panel -->
+      <div class="client-panel reveal" id="client-panel">
+        <div class="client-panel-head">
+          <div class="client-logo-box" id="panel-logo">
+            <img src="assets/Clients logo/AMCET.png" alt="Annai Mira College of Engineering and Technology">
+          </div>
+          <div class="client-panel-info">
+            <span class="client-eyebrow">Client</span>
+            <h2 id="panel-name">Annai Mira College of Engineering and Technology (AMCET)</h2>
+            <p class="client-tagline" id="panel-tagline">Media Production &amp; Digital Visibility</p>
+          </div>
+        </div>
+        <p class="client-about" id="panel-desc">We support the college by capturing important academic, cultural, and
+          technical events through professional videography and high-quality video editing. In addition, we improve the
+          institution's digital reach by implementing Search Engine Optimization (SEO) strategies for its media
+          content.</p>
+        <div class="client-services-label">What we provide</div>
+        <div class="client-services" id="panel-services">
+          <span class="client-service-chip">Event Videography</span>
+          <span class="client-service-chip">Professional Video Editing</span>
+          <span class="client-service-chip">Media SEO Optimization</span>
+        </div>
+      </div>
+
+      <!-- Works Heading -->
+      <div class="works-heading reveal">
+        <h2><span class="text-gradient">Selected Work</span></h2>
+        <span class="works-count" id="works-count">5 projects</span>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="featured-grid" id="work-grid"></div>
+
+      <!-- Empty State -->
+      <div class="empty-state" id="works-empty" style="display: none;">
+        <p>No projects in this category yet. Check back soon.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="section" style="background: var(--secondary-bg);">
+    <div class="container text-center">
+      <h2 class="reveal">Have a <span class="text-gradient">Project</span> in Mind?</h2>
+      <p class="reveal stagger-1 mx-auto-mb-24" style="max-width: 600px;">Let's collaborate to bring your vision to life
+        with professional design and media production.</p>
+      <div class="reveal stagger-2" style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+        <a href="contact.html" class="btn btn-primary">Contact Us</a>
+        <a href="services.html" class="btn btn-secondary">View Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+
+
+  <!-- Scripts -->
+  <script src="js/particles.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/works.js"></script>
+</body>
+
+</html>

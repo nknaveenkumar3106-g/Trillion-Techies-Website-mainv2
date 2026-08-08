@@ -1767,9 +1767,32 @@ grid-template-columns: repeat(2, 1fr);
 }
 
 
+.why-grid {
+grid-template-columns: repeat(2, 1fr);
+}
+
+
+.timeline-line {
+left: 24px;
+transform: none;
+}
+
+.timeline-number {
+left: 24px;
+}
+
 .timeline-item {
 grid-template-columns: 1fr;
 gap: 30px;
+padding: 0 0 60px 70px;
+}
+
+.timeline-content {
+grid-row: 1;
+}
+
+.timeline-visual {
+grid-row: 2;
 }
 
 /* Reset the alternating column placement for single-column layout */
@@ -1779,7 +1802,6 @@ grid-column: 1;
 
 .timeline-item:nth-child(even) .timeline-visual {
 grid-column: 1;
-grid-row: auto;
 }
 
 
@@ -1938,19 +1960,24 @@ grid-template-columns: 1fr;
 
 
 /* Process page: compact timeline panels */
+.timeline-line {
+left: 16px;
+}
+
+.timeline-item {
+padding: 0 0 40px 50px;
+}
+
 .timeline-content,
 .timeline-visual {
 padding: 24px;
 }
 
 .timeline-number {
-width: 48px;
-height: 48px;
-font-size: 1.1rem;
-}
-
-.timeline-item {
-padding-bottom: 56px;
+left: 16px;
+width: 40px;
+height: 40px;
+font-size: 1rem;
 }
 
 .visual-timeline {

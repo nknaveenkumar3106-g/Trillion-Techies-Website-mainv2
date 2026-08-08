@@ -46,7 +46,7 @@ const WORKS_CLIENTS = {
   yi: {
     name: 'Young Indians',
     fullName: 'Young Indians (Yi)',
-    logo: '',
+    logo: 'assets/Clients logo/Yi - white logo hq .png',
     tagline: 'National Event Digital Media Handling',
     showOnly: 'video',
     maxShow: 3,

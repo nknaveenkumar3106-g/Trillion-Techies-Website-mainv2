@@ -435,21 +435,37 @@ html {
 }
 
 /* ==================== SCROLLBAR STYLES ==================== */
+html {
+  scrollbar-width: thin;
+  scrollbar-color: var(--primary-gold, #FDC634) var(--primary-bg, #1A1A1A);
+}
+
 ::-webkit-scrollbar {
   width: 8px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #1A1A1A;
+  background: var(--primary-bg, #1A1A1A);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #FDC634;
+  background: var(--primary-gold, #FDC634);
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #EAB308;
+  background: var(--primary-hover, #EAB308);
+}
+
+/* Light Theme overrides */
+[data-theme="light"] ::-webkit-scrollbar-track {
+  background: var(--primary-bg);
+}
+[data-theme="light"] ::-webkit-scrollbar-thumb {
+  background: var(--primary-gold);
+}
+[data-theme="light"] ::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-hover);
 }
 
 /* ==================== RESPONSIVE ANIMATIONS ==================== */

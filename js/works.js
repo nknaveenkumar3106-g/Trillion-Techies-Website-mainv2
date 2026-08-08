@@ -26,7 +26,7 @@ const WORKS_CLIENTS = {
   rbmhss: {
     name: 'RBMHSS',
     fullName: 'Rathinagiri Bageerathan Matric Higher Secondary School',
-    logo: 'assets/Clients logo/RBMHS.jpeg',
+    logo: 'assets/Clients logo/RBMHS.png',
     tagline: 'Complete Digital Marketing Partner',
     posterRatio: '3/4',
     description:
@@ -46,7 +46,7 @@ const WORKS_CLIENTS = {
   yi: {
     name: 'Young Indians',
     fullName: 'Young Indians (Yi)',
-    logo: 'assets/Clients logo/Yi - white logo hq .png',
+    logo: 'assets/Clients logo/Yi - white logo hq.png',
     tagline: 'National Event Digital Media Handling',
     showOnly: 'video',
     maxShow: 3,

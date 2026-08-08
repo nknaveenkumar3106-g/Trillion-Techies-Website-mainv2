@@ -1798,10 +1798,12 @@ grid-row: 2;
 /* Reset the alternating column placement for single-column layout */
 .timeline-item:nth-child(even) .timeline-content {
 grid-column: 1;
+grid-row: 1;
 }
 
 .timeline-item:nth-child(even) .timeline-visual {
 grid-column: 1;
+grid-row: 2;
 }
 
 
